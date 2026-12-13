@@ -64,12 +64,13 @@
   --ch-thin-1: #ECECE7; --ch-thin-2: #C9CBC6;
   --ch-out-1: #B0B4BA; --ch-out-2: #80858D;
   --ch-neutral-1: var(--charcoal-3); --ch-neutral-2: var(--charcoal);
-  /* 會員柱狀圖色階：依人數高低由深炭漸到柔灰（最高一根另加深炭數字膠囊；Appstle 校準線用暖橘點綴） */
-  --bar-0a: #3A4352; --bar-0b: var(--charcoal);
-  --bar-1a: #6B7280; --bar-1b: var(--charcoal-3);
-  --bar-2a: #A3A8B0; --bar-2b: #858B95;
-  --bar-3a: #CDD0D4; --bar-3b: #B0B4BA;
-  --bar-4a: #E4E5E1; --bar-4b: #CFD1CC;
+  /* 會員柱狀圖色階（Judy 方案 1）：依人數高低由皇家紫漸到蘭花紫（最高一根另加皇家紫數字膠囊；Appstle 校準線用暖橘點綴） */
+  --bar-0a: #6D28D9; --bar-0b: #4C1D95;
+  --bar-1a: #8B5CF6; --bar-1b: #6D28D9;
+  --bar-2a: #A855F7; --bar-2b: #9333EA;
+  --bar-3a: #D8B4FE; --bar-3b: #C084FC;
+  --bar-4a: #F4B8F0; --bar-4b: #E39BDD;
+  --top-pill: #4C1D95;
   /* 動態曲線（全站統一）：Apple 緩出、彈性回彈、柔和彈性（滑動膠囊用，長距離不過度回彈） */
   --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);

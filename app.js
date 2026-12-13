@@ -671,7 +671,7 @@
   }
   const barDefs = (gid, vertical, user) => [0, 1, 2, 3, 4].map((k) => lg(`${gid}L${k}`, `var(--bar-${k}a)`, `var(--bar-${k}b)`, vertical, user)).join('');
   // 最高一根的數字膠囊（深炭藍黑底、白字，深色數據徽章）
-  const topPill = (cx, y, txt, size) => { const w = String(txt).length * (size * 0.62) + 16; return `<g class="fade-in" pointer-events="none"><rect x="${f1(cx - w / 2)}" y="${f1(y - size - 4)}" width="${f1(w)}" height="${size + 9}" rx="${(size + 9) / 2}" fill="var(--charcoal)"/><text class="val" data-on="rect" x="${f1(cx)}" y="${f1(y)}" text-anchor="middle" font-size="${size}" style="fill:var(--surface)">${txt}</text></g>`; };
+  const topPill = (cx, y, txt, size) => { const w = String(txt).length * (size * 0.62) + 16; return `<g class="fade-in" pointer-events="none"><rect x="${f1(cx - w / 2)}" y="${f1(y - size - 4)}" width="${f1(w)}" height="${size + 9}" rx="${(size + 9) / 2}" fill="var(--top-pill)"/><text class="val" data-on="rect" x="${f1(cx)}" y="${f1(y)}" text-anchor="middle" font-size="${size}" style="fill:var(--surface)">${txt}</text></g>`; };
   function vbarChart(items, W, title, desc) {
     const H = 300, L = 36, R = 8, top = 34, B = 40;
     const max = niceMax(Math.max(1, ...items.map((x) => Math.max(x.v || 0, x.v2 || 0))));
