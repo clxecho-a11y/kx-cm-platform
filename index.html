@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F4F4F0">
+<title>頻道經理每日工作平台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23EF783C'/%3E%3Cpath d='M9 22V10h3v12zm5.5 0V14h3v8zM20 22v-9h3v9z' fill='%231B2330'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=70">
+</head>
+<body>
+<a class="skip" href="#main">跳至內容</a>
+<div class="app">
+  <aside class="sidebar"><div class="side-inner">
+    <a class="brand" href="#tab=overview" data-home>
+      <span class="logo" aria-hidden="true">KX</span>
+      <span><b>頻道工作台</b><small>頻道經理每日工作平台</small></span>
+    </a>
+    <nav class="tabs" aria-label="工作區">
+      <div class="tabs-row" id="tabs">
+        <span class="slide-ind tab-ind" aria-hidden="true"><i class="si-l"></i><i class="si-m"></i><i class="si-r"></i></span>
+        <a href="#tab=overview" data-tab="overview"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="2.5" width="6" height="6" rx="2"/><rect x="11.5" y="2.5" width="6" height="6" rx="2"/><rect x="2.5" y="11.5" width="6" height="6" rx="2"/><rect x="11.5" y="11.5" width="6" height="6" rx="2"/></svg><span>總覽</span></a>
+        <a href="#tab=topics" data-tab="topics"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4h12v9H9l-4 3v-3H4z"/></svg><span>選題溝通</span></a>
+        <a href="#tab=packaging" data-tab="packaging"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="15" height="11" rx="2.5"/><path d="M5.5 12.5l3-3 2.5 2.5 1.5-1.5 2 2"/></svg><span>換標題縮圖</span></a>
+        <a href="#tab=weekly" data-tab="weekly"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 15l4.5-5 3 3L17 6"/><path d="M12.5 6H17v4.5"/></svg><span>改善週報流程</span></a>
+        <a href="#tab=membership" data-tab="membership"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3l2.2 4.4 4.8.7-3.5 3.4.8 4.8L10 14l-4.3 2.3.8-4.8L3 8.1l4.8-.7z"/></svg><span>推廣會員與會員節目</span></a>
+        <a href="#tab=sms" data-tab="sms"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><rect x="5.5" y="2.5" width="9" height="15" rx="2.5"/><path d="M8.5 14.5h3"/></svg><span>推廣短號</span></a>
+      </div>
+    </nav>
+    <div class="side-foot" id="side-foot" aria-live="polite"></div>
+  </div></aside>
+
+  <div class="content">
+    <header class="topbar">
+      <div class="top-title">
+        <h1>頻道經理每日工作平台</h1>
+        <time id="fresh" class="fresh">資料讀取中</time>
+      </div>
+      <div class="top-tools">
+        <span id="sync-pill" class="sync-pill is-checking" role="status" aria-live="polite"><i class="sp-dot" aria-hidden="true"></i><span>同步狀態讀取中</span></span>
+        <div class="code-cap" id="code-cap">
+          <button type="button" class="cap-btn" id="code-btn" aria-expanded="false" aria-controls="code-panel"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="4" y="9" width="12" height="8.5" rx="2.5"/><path d="M7 9V6.5a3 3 0 0 1 6 0V9"/></svg><span id="code-btn-t">團隊存取碼</span></button>
+          <div class="code-panel" id="code-panel" hidden>
+            <form id="code-form" autocomplete="off">
+              <p class="cp-title">團隊存取碼</p>
+              <label class="cp-l" for="code-in">存取碼（不顯示明碼）</label>
+              <input id="code-in" type="password" autocomplete="off" maxlength="64" spellcheck="false" placeholder="輸入團隊存取碼">
+              <label class="cp-l" for="code-signer">署名（選填）</label>
+              <select id="code-signer"><option value="">不署名</option></select>
+              <div class="cp-actions"><button type="submit" class="btn">儲存</button><button type="button" class="btn secondary" id="code-clear">清除</button></div>
+              <p class="cp-note">只存在這台電腦的瀏覽器，送出到雲端試算表時才會用到；本機預覽模式不需要。</p>
+              <p class="cp-msg" id="code-msg" role="status"></p>
+            </form>
+          </div>
+        </div>
+        <label class="picker"><span>頻道</span>
+          <select id="ch" aria-label="選擇頻道"><option value="">全部頻道</option></select>
+        </label>
+      </div>
+    </header>
+    <section id="health" class="health" aria-label="資料來源健康狀態"></section>
+    <div id="alerts" aria-live="polite"></div>
+    <main id="main" tabindex="-1">
+      <p class="muted">讀取資料中…</p>
+    </main>
+    <footer class="foot">
+      <section class="card rules-card" aria-labelledby="rules-h">
+        <h2 id="rules-h" class="card-title">判定規則</h2>
+        <ul class="rules" id="rules">
+          <li><span class="rule-k">直播與首播</span><span>下播後 1 小時判定、下播後 2 小時複查</span></li>
+          <li><span class="rule-k">錄播</span><span>發佈後 2 小時判定</span></li>
+          <li><span class="rule-k">換標題縮圖「及時」</span><span>節目發佈（直播、首播為下播）後約 2 小時流量不好時，經理有沒有換縮圖／標題或做 A/B 測試</span></li>
+          <li><span class="rule-k">比值分級</span><span>0.90 以上流量正常；0.70–0.90 待觀察；0.70 以下流量偏低</span></li>
+          <li><span class="rule-k">資料中斷</span><span>來源讀不到時一律顯示「資料中斷」，不顯示 0，也不算沒處理</span></li>
+        </ul>
+        <p class="note">所有日期與時間皆為美東時間（ET）。顏色：綠＝正常／達標，紅＝異常未處理，橙＝重點關注／待觀察，灰＝資料中斷或待串接；青檸綠卡＝核心正向重點、柔粉紫卡＝次要摘要／進行中。公開頁面，無登入；請勿在頁內填寫表單填入個資或未公開資訊。</p>
+      </section>
+    </footer>
+  </div>
+</div>
+<dialog id="card" aria-labelledby="card-title"></dialog>
+<dialog id="lightbox" class="lightbox" aria-labelledby="lb-title">
+  <div class="lb-panel">
+    <button type="button" class="close lb-close" data-lb-close aria-label="關閉大圖">✕</button>
+    <div class="lb-media" id="lb-media"><img id="lb-img" alt="" decoding="async"><span class="lb-fb">縮圖無法載入</span></div>
+    <div class="lb-cap"><h2 id="lb-title">節目縮圖</h2><a id="lb-link" class="btn" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">在 YouTube 看原片<span class="sr">（另開分頁）</span></a></div>
+  </div>
+</dialog>
+<script src="app.js?v=70"></script>
+</body>
+</html>
